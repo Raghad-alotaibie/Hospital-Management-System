@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital -  Healthcare</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-hospital"></i>
+                <h1>Hospital</h1>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="pages/departments.html">Departments</a></li>
+                    <li><a href="pages/doctors.html">Doctors</a></li>
+                    <li><a href="pages/services.html">Services</a></li>
+                    <li><a href="pages/appointments.html">Appointments</a></li>
+                    <li><a href="pages/contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+              
+                <button class="btn btn-primary" onclick="location.href='pages/appointments.html'">Book Appointment</button>
+            </div>
+            
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Your Health is Our Priority</h2>
+            <p>Providing world-class healthcare with compassion and excellence for over 25 years.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="location.href='pages/appointments.html'">Book an Appointment</button>
+                <button class="btn btn-secondary" onclick="location.href='pages/services.html'">Our Services</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Modern Hospital">
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose Us</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3>Expert Doctors</h3>
+                    <p>Our team includes leading specialists with international experience.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-procedures"></i>
+                    </div>
+                    <h3>Modern Equipment</h3>
+                    <p>State-of-the-art medical technology for accurate diagnosis and treatment.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>24/7 Emergency</h3>
+                    <p>Round-the-clock emergency services with immediate care.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Patient Care</h3>
+                    <p>Compassionate and personalized care for all our patients.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Departments Section -->
+    <section class="departments">
+        <div class="container">
+            <h2 class="section-title">Our Medical Departments</h2>
+            <div class="departments-grid">
+                <div class="department-card">
+                    <i class="fas fa-heartbeat"></i>
+                    <h3>Cardiology</h3>
+                    <p>Comprehensive heart care with advanced diagnostic tools.</p>
+                </div>
+                
+                <div class="department-card">
+                    <i class="fas fa-baby"></i>
+                    <h3>Pediatrics</h3>
+                    <p>Specialized care for children from newborns to adolescents.</p>
+                </div>
+                
+                <div class="department-card">
+                    <i class="fas fa-brain"></i>
+                    <h3>Neurology</h3>
+                    <p>Treatment for disorders of the nervous system and brain.</p>
+                </div>
+                
+                <div class="department-card">
+                    <i class="fas fa-bone"></i>
+                    <h3>Orthopedics</h3>
+                    <p>Expert care for bones, joints, and musculoskeletal system.</p>
+                </div>
+                
+                <div class="department-card">
+                    <i class="fas fa-teeth"></i>
+                    <h3>Dentistry</h3>
+                    <p>Complete dental care for all ages with modern techniques.</p>
+                </div>
+                
+                <div class="department-card">
+                    <i class="fas fa-eye"></i>
+                    <h3>Ophthalmology</h3>
+                    <p>Specialized eye care and vision correction services.</p>
+                </div>
+            </div>
+            <div class="section-actions">
+                <button class="btn btn-outline" onclick="location.href='pages/departments.html'">View All Departments</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Need Emergency Care?</h2>
+                <p>Our emergency department is open 24/7 to provide immediate medical attention.</p>
+                <div class="cta-actions">
+                    <button class="btn btn-light" onclick="location.href='tel:+1234567890'">
+                        <i class="fas fa-phone"></i> Call Now: +123 456 7890
+                    </button>
+                    <button class="btn btn-outline-light" onclick="location.href='pages/contact.html'">Get Directions</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-hospital"></i>
+                        <h2>Hospital</h2>
+                    </div>
+                    <p>Providing quality healthcare services with compassion and excellence since 1998.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="pages/about.html">About Us</a></li>
+                        <li><a href="pages/departments.html">Departments</a></li>
+                        <li><a href="pages/doctors.html">Doctors</a></li>
+                        <li><a href="pages/services.html">Services</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Patient Services</h3>
+                    <ul>
+                        <li><a href="pages/appointments.html">Book Appointment</a></li>
+                        <li><a href="pages/portal.html">Patient Portal</a></li>
+                        <li><a href="#">Insurance Information</a></li>
+                        <li><a href="#">Billing & Payments</a></li>
+                        <li><a href="#">Visitor Information</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Medical Drive, Health City</li>
+                        <li><i class="fas fa-phone"></i> +123 456 7890</li>
+                        <li><i class="fas fa-envelope"></i> info@hospital.com</li>
+                        <li><i class="fas fa-clock"></i> Open 24/7</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Hospital. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+
+    <script src="script.js"></script>
+</body>
+</html>

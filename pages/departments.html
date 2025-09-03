@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Departments - Hospital</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-hospital"></i>
+                <h1> Hospital</h1>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="departments.html" class="active">Departments</a></li>
+                    <li><a href="doctors.html">Doctors</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="appointments.html">Appointments</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+               
+                <button class="btn btn-primary" onclick="location.href='appointments.html'">Book Appointment</button>
+            </div>
+            
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Medical Departments</h1>
+            <p>Explore our specialized medical departments and comprehensive healthcare services</p>
+        </div>
+    </section>
+
+    <!-- Departments Content -->
+    <section class="page-content">
+        <div class="container">
+            <div class="department-filter">
+                <button class="filter-btn active" data-filter="all">All Departments</button>
+                <button class="filter-btn" data-filter="cardiology">Cardiology</button>
+                <button class="filter-btn" data-filter="orthopedics">Orthopedics</button>
+                <button class="filter-btn" data-filter="neurology">Neurology</button>
+                <button class="filter-btn" data-filter="pediatrics">Pediatrics</button>
+                <button class="filter-btn" data-filter="surgery">Surgery</button>
+            </div>
+            
+            <div class="departments-grid">
+                <div class="department-card" data-category="cardiology">
+                    <i class="fas fa-heartbeat"></i>
+                    <h3>Cardiology</h3>
+                    <p>Comprehensive heart care with advanced diagnostic tools and treatment options.</p>
+                    <a href="#" class="read-more">Learn More</a>
+                </div>
+                
+                <div class="department-card" data-category="orthopedics">
+                    <i class="fas fa-bone"></i>
+                    <h3>Orthopedics</h3>
+                    <p>Expert care for bones, joints, and musculoskeletal conditions.</p>
+                    <a href="#" class="read-more">Learn More</a>
+                </div>
+                
+                <div class="department-card" data-category="neurology">
+                    <i class="fas fa-brain"></i>
+                    <h3>Neurology</h3>
+                    <p>Specialized treatment for disorders of the nervous system and brain.</p>
+                    <a href="#" class="read-more">Learn More</a>
+                </div>
+                
+                <div class="department-card" data-category="pediatrics">
+                    <i class="fas fa-baby"></i>
+                    <h3>Pediatrics</h3>
+                    <p>Comprehensive healthcare for children from birth through adolescence.</p>
+                    <a href="#" class="read-more">Learn More</a>
+                </div>
+                
+                <div class="department-card" data-category="surgery">
+                    <i class="fas fa-procedures"></i>
+                    <h3>General Surgery</h3>
+                    <p>Advanced surgical procedures with minimally invasive techniques.</p>
+                    <a href="#" class="read-more">Learn More</a>
+                </div>
+                
+                <div class="department-card" data-category="cardiology">
+                    <i class="fas fa-lungs"></i>
+                    <h3>Pulmonology</h3>
+                    <p>Specialized care for respiratory system disorders and lung diseases.</p>
+                    <a href="#" class="read-more">Learn More</a>
+                </div>
+                
+                <div class="department-card" data-category="surgery">
+                    <i class="fas fa-brain"></i>
+                    <h3>Neurosurgery</h3>
+                    <p>Surgical treatment for disorders of the brain, spine, and nerves.</p>
+                    <a href="#" class="read-more">Learn More</a>
+                </div>
+                
+                <div class="department-card" data-category="orthopedics">
+                    <i class="fas fa-wheelchair"></i>
+                    <h3>Physical Therapy</h3>
+                    <p>Rehabilitation services to restore movement and functional ability.</p>
+                    <a href="#" class="read-more">Learn More</a>
+                </div>
+            </div>
+            
+            <!-- Department Details -->
+            <div class="department-detail">
+                <div class="department-info">
+                    <h2>Cardiology Department</h2>
+                    <p>Our Cardiology Department provides comprehensive cardiovascular care with state-of-the-art technology and a team of experienced cardiologists. We offer preventive care, diagnosis, and treatment for all types of heart conditions.</p>
+                    
+                    <h3>Our Services Include:</h3>
+                    <ul>
+                        <li>Cardiac catheterization and angioplasty</li>
+                        <li>Electrophysiology studies</li>
+                        <li>Echocardiography</li>
+                        <li>Stress testing</li>
+                        <li>Pacemaker and defibrillator implantation</li>
+                        <li>Cardiac rehabilitation</li>
+                    </ul>
+                    
+                    <p>Our team is dedicated to providing personalized care and developing treatment plans tailored to each patient's unique needs.</p>
+                </div>
+                
+                <div class="department-services">
+                    <h3>Department Head</h3>
+                    <div class="doctor-card">
+                        <div class="doctor-image">
+                        </div>
+                        <div class="doctor-info">
+                            <h4>Dr. Sarah Johnson</h4>
+                            <p class="doctor-specialty">Chief of Cardiology</p>
+                            <p>Board-certified cardiologist with over 15 years of experience in interventional cardiology.</p>
+                        </div>
+                    </div>
+                    
+                    <h3>Available Services</h3>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Emergency Cardiac Care</li>
+                        <li><i class="fas fa-check-circle"></i> Non-Invasive Cardiology</li>
+                        <li><i class="fas fa-check-circle"></i> Interventional Cardiology</li>
+                        <li><i class="fas fa-check-circle"></i> Cardiac Surgery</li>
+                        <li><i class="fas fa-check-circle"></i> Cardiac Rehabilitation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-hospital"></i>
+                        <h2>Hospital</h2>
+                    </div>
+                    <p>Providing quality healthcare services with compassion and excellence since 1998.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="departments.html">Departments</a></li>
+                        <li><a href="doctors.html">Doctors</a></li>
+                        <li><a href="services.html">Services</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Patient Services</h3>
+                    <ul>
+                        <li><a href="appointments.html">Book Appointment</a></li>
+                        <li><a href="portal.html">Patient Portal</a></li>
+                        <li><a href="#">Insurance Information</a></li>
+                        <li><a href="#">Billing & Payments</a></li>
+                        <li><a href="#">Visitor Information</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Medical Drive, Health City</li>
+                        <li><i class="fas fa-phone"></i> +123 456 7890</li>
+                        <li><i class="fas fa-envelope"></i> info@hospital.com</li>
+                        <li><i class="fas fa-clock"></i> Open 24/7</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Hospital. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+
+    <script src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Doctors - Hospital</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-hospital"></i>
+                <h1> Hospital</h1>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="departments.html">Departments</a></li>
+                    <li><a href="doctors.html" class="active">Doctors</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="appointments.html">Appointments</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                
+                <button class="btn btn-primary" onclick="location.href='appointments.html'">Book Appointment</button>
+            </div>
+            
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Medical Experts</h1>
+            <p>Meet our team of highly qualified and experienced healthcare professionals</p>
+        </div>
+    </section>
+
+    <!-- Doctors Content -->
+    <section class="page-content">
+        <div class="container">
+            <div class="doctor-filters">
+                <div class="filter-group">
+                    <label for="department-filter">Department:</label>
+                    <select id="department-filter" class="doctor-filter">
+                        <option value="all">All Departments</option>
+                        <option value="cardiology">Cardiology</option>
+                        <option value="orthopedics">Orthopedics</option>
+                        <option value="neurology">Neurology</option>
+                        <option value="pediatrics">Pediatrics</option>
+                        <option value="surgery">Surgery</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label for="availability-filter">Availability:</label>
+                    <select id="availability-filter" class="doctor-filter">
+                        <option value="all">All</option>
+                        <option value="available">Available Today</option>
+                        <option value="week">This Week</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label for="search-doctor">Search:</label>
+                    <input type="text" id="search-doctor" placeholder="Search by name or specialty">
+                </div>
+            </div>
+            
+            <div class="doctors-grid">
+                <div class="doctor-card" data-department="cardiology" data-availability="available">
+                    <div class="doctor-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Sarah </h3>
+                        <p class="doctor-specialty">Cardiologist</p>
+                        <p class="doctor-experience">15+ years of experience</p>
+                        <div class="doctor-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.5 (128 reviews)</span>
+                        </div>
+                        <div class="doctor-availability available">Available Today</div>
+                    </div>
+                    <div class="doctor-actions">
+                        <button class="btn btn-primary" onclick="location.href='appointments.html'">Book Appointment</button>
+                        <button class="btn btn-outline view-profile">View Profile</button>
+                    </div>
+                </div>
+                
+                <div class="doctor-card" data-department="orthopedics" data-availability="week">
+                    <div class="doctor-icon">
+                        <i class="fas fa-bone"></i>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Mohammed</h3>
+                        <p class="doctor-specialty">Orthopedic Surgeon</p>
+                        <p class="doctor-experience">12+ years of experience</p>
+                        <div class="doctor-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>4.8 (94 reviews)</span>
+                        </div>
+                        <div class="doctor-availability not-available">Available Next Week</div>
+                    </div>
+                    <div class="doctor-actions">
+                        <button class="btn btn-primary" onclick="location.href='appointments.html'">Book Appointment</button>
+                        <button class="btn btn-outline view-profile">View Profile</button>
+                    </div>
+                </div>
+                
+                <div class="doctor-card" data-department="neurology" data-availability="available">
+                    <div class="doctor-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Ali</h3>
+                        <p class="doctor-specialty">Neurologist</p>
+                        <p class="doctor-experience">10+ years of experience</p>
+                        <div class="doctor-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>4.2 (76 reviews)</span>
+                        </div>
+                        <div class="doctor-availability available">Available Today</div>
+                    </div>
+                    <div class="doctor-actions">
+                        <button class="btn btn-primary" onclick="location.href='appointments.html'">Book Appointment</button>
+                        <button class="btn btn-outline view-profile">View Profile</button>
+                    </div>
+                </div>
+                
+                <div class="doctor-card" data-department="pediatrics" data-availability="available">
+                    <div class="doctor-icon">
+                        <i class="fas fa-baby"></i>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Norah</h3>
+                        <p class="doctor-specialty">Pediatrician</p>
+                        <p class="doctor-experience">18+ years of experience</p>
+                        <div class="doctor-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>4.9 (203 reviews)</span>
+                        </div>
+                        <div class="doctor-availability available">Available Today</div>
+                    </div>
+                    <div class="doctor-actions">
+                        <button class="btn btn-primary" onclick="location.href='appointments.html'">Book Appointment</button>
+                        <button class="btn btn-outline view-profile">View Profile</button>
+                    </div>
+                </div>
+                
+                <div class="doctor-card" data-department="surgery" data-availability="week">
+                    <div class="doctor-icon">
+                        <i class="fas fa-procedures"></i>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Maha</h3>
+                        <p class="doctor-specialty">General Surgeon</p>
+                        <p class="doctor-experience">14+ years of experience</p>
+                        <div class="doctor-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.6 (87 reviews)</span>
+                        </div>
+                        <div class="doctor-availability not-available">Available Next Week</div>
+                    </div>
+                    <div class="doctor-actions">
+                        <button class="btn btn-primary" onclick="location.href='appointments.html'">Book Appointment</button>
+                        <button class="btn btn-outline view-profile">View Profile</button>
+                    </div>
+                </div>
+                
+                <div class="doctor-card" data-department="cardiology" data-availability="available">
+                    <div class="doctor-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. reem</h3>
+                        <p class="doctor-specialty">Cardiothoracic Surgeon</p>
+                        <p class="doctor-experience">16+ years of experience</p>
+                        <div class="doctor-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>4.9 (142 reviews)</span>
+                        </div>
+                        <div class="doctor-availability available">Available Today</div>
+                    </div>
+                    <div class="doctor-actions">
+                        <button class="btn btn-primary" onclick="location.href='appointments.html'">Book Appointment</button>
+                        <button class="btn btn-outline view-profile">View Profile</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pagination">
+                <button class="btn btn-outline"><i class="fas fa-chevron-left"></i> Previous</button>
+                <span>Page 1 of 3</span>
+                <button class="btn btn-outline">Next <i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctor  -->
+    <div class="modal" id="doctor-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Doctor Profile</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="doctor-detail">
+                    <div class="doctor-icon-large">
+                        <i class="fas fa-user-md" id="modal-doctor-icon"></i>
+                    </div>
+                    <div class="doctor-info">
+                        <h3 id="modal-doctor-name"></h3>
+                        <p class="doctor-specialty" id="modal-doctor-specialty"></p>
+                        <p class="doctor-experience" id="modal-doctor-experience"></p>
+                        <p class="doctor-education" id="modal-doctor-education"></p>
+                        
+                        <div class="doctor-bio">
+                            <h4>About</h4>
+                            <p id="modal-doctor-bio"></p>
+                        </div>
+                        
+                        <div class="doctor-schedule">
+                            <h4>Availability</h4>
+                            <div class="schedule-days">
+                                <div class="day">Mon: 9:00 AM - 5:00 PM</div>
+                                <div class="day">Tue: 9:00 AM - 5:00 PM</div>
+                                <div class="day">Wed: 9:00 AM - 5:00 PM</div>
+                                <div class="day">Thu: 9:00 AM - 5:00 PM</div>
+                                <div class="day">Fri: 9:00 AM - 3:00 PM</div>
+                                <div class="day">Sat: Closed</div>
+                                <div class="day">Sun: Closed</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary" onclick="location.href='appointments.html'">Book Appointment</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-hospital"></i>
+                        <h2> Hospital</h2>
+                    </div>
+                    <p>Providing quality healthcare services with compassion and excellence since 1998.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="departments.html">Departments</a></li>
+                        <li><a href="doctors.html">Doctors</a></li>
+                        <li><a href="services.html">Services</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Patient Services</h3>
+                    <ul>
+                        <li><a href="appointments.html">Book Appointment</a></li>
+                        <li><a href="portal.html">Patient Portal</a></li>
+                        <li><a href="#">Insurance Information</a></li>
+                        <li><a href="#">Billing & Payments</a></li>
+                        <li><a href="#">Visitor Information</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Medical Drive, Health City</li>
+                        <li><i class="fas fa-phone"></i> +123 456 7890</li>
+                        <li><i class="fas fa-envelope"></i> info@hospital.com</li>
+                        <li><i class="fas fa-clock"></i> Open 24/7</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Hospital. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+
+    <script src="../script.js"></script>
+    <script>
+        // Doctor profile modal functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const viewProfileButtons = document.querySelectorAll('.view-profile');
+            const modal = document.getElementById('doctor-modal');
+            const closeBtn = document.querySelector('.close');
+            
+            // Doctor data for modal
+            const doctors = {
+                "Dr. Sarah Johnson": {
+                    icon: "fas fa-heartbeat",
+                    specialty: "Cardiologist",
+                    experience: "15+ years of experience",
+                    education: "MD, Harvard Medical School",
+                    bio: "Dr. Johnson is a board-certified cardiologist specializing in interventional cardiology. She has performed over 2,000 cardiac procedures and is renowned for her expertise in complex coronary interventions."
+                },
+                "Dr. Michael Chen": {
+                    icon: "fas fa-bone",
+                    specialty: "Orthopedic Surgeon",
+                    experience: "12+ years of experience",
+                    education: "MD, Johns Hopkins University",
+                    bio: "Dr. Chen specializes in joint replacement and sports medicine. He has helped hundreds of patients regain mobility and return to their active lifestyles through minimally invasive surgical techniques."
+                },
+                "Dr. Amanda Rodriguez": {
+                    icon: "fas fa-brain",
+                    specialty: "Neurologist",
+                    experience: "10+ years of experience",
+                    education: "MD, Stanford University",
+                    bio: "Dr. Rodriguez is an expert in the diagnosis and treatment of neurological disorders. Her research on migraine therapies has been published in several prestigious medical journals."
+                },
+                "Dr. James Wilson": {
+                    icon: "fas fa-baby",
+                    specialty: "Pediatrician",
+                    experience: "18+ years of experience",
+                    education: "MD, University of California",
+                    bio: "Dr. Wilson has dedicated his career to children's health. He is known for his gentle approach and expertise in developmental pediatrics and adolescent medicine."
+                },
+                "Dr. Robert Kim": {
+                    icon: "fas fa-procedures",
+                    specialty: "General Surgeon",
+                    experience: "14+ years of experience",
+                    education: "MD, Mayo Clinic",
+                    bio: "Dr. Kim specializes in minimally invasive laparoscopic surgery. He has expertise in gastrointestinal surgery and surgical oncology, with a focus on patient-centered care."
+                },
+                "Dr. Lisa Patel": {
+                    icon: "fas fa-heart",
+                    specialty: "Cardiothoracic Surgeon",
+                    experience: "16+ years of experience",
+                    education: "MD, Cleveland Clinic",
+                    bio: "Dr. Patel is a renowned cardiothoracic surgeon with expertise in complex heart surgeries, including valve repairs and heart transplants. She is committed to advancing surgical techniques for better patient outcomes."
+                }
+            };
+            
+            // Open modal when view profile is clicked
+            viewProfileButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const doctorCard = this.closest('.doctor-card');
+                    const doctorName = doctorCard.querySelector('h3').textContent;
+                    const doctorData = doctors[doctorName];
+                    
+                    if (doctorData) {
+                        document.getElementById('modal-doctor-icon').className = doctorData.icon;
+                        document.getElementById('modal-doctor-name').textContent = doctorName;
+                        document.getElementById('modal-doctor-specialty').textContent = doctorData.specialty;
+                        document.getElementById('modal-doctor-experience').textContent = doctorData.experience;
+                        document.getElementById('modal-doctor-education').textContent = doctorData.education;
+                        document.getElementById('modal-doctor-bio').textContent = doctorData.bio;
+                        
+                        modal.style.display = 'block';
+                    }
+                });
+            });
+            
+            // Close modal
+            closeBtn.addEventListener('click', function() {
+                modal.style.display = 'none';
+            });
+            
+            // Close modal when clicking outside
+            window.addEventListener('click', function(event) {
+                if (event.target === modal) {
+                    modal.style.display = 'none';
+                }
+            });
+            
+            // Search functionality
+            const searchInput = document.getElementById('search-doctor');
+            searchInput.addEventListener('keyup', function() {
+                const searchTerm = this.value.toLowerCase();
+                const doctorCards = document.querySelectorAll('.doctor-card');
+                
+                doctorCards.forEach(card => {
+                    const doctorName = card.querySelector('h3').textContent.toLowerCase();
+                    const doctorSpecialty = card.querySelector('.doctor-specialty').textContent.toLowerCase();
+                    
+                    if (doctorName.includes(searchTerm) || doctorSpecialty.includes(searchTerm)) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

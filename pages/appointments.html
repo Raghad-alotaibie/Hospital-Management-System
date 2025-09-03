@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment - Hospital</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-hospital"></i>
+                <h1>Hospital</h1>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="departments.html">Departments</a></li>
+                    <li><a href="doctors.html">Doctors</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="appointments.html" class="active">Appointments</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+              
+                <button class="btn btn-primary" onclick="location.href='appointments.html'">Book Appointment</button>
+            </div>
+            
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Book an Appointment</h1>
+            <p>Schedule your visit with our healthcare professionals</p>
+        </div>
+    </section>
+
+    <!-- Appointments Content -->
+    <section class="page-content">
+        <div class="container">
+            <div class="appointment-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" data-tab="new-appointment">New Appointment</button>
+                    <button class="tab-btn" data-tab="my-appointments">My Appointments</button>
+                    <button class="tab-btn" data-tab="urgent-care">Urgent Care</button>
+                </div>
+                
+                <div class="tab-content active" id="new-appointment">
+                    <div class="appointment-form-container">
+                        <div class="form-header">
+                            <h2>Schedule Your Visit</h2>
+                            <p>Fill out the form below to book your appointment</p>
+                        </div>
+                        
+                        <form id="appointment-form" class="appointment-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="department">Department *</label>
+                                    <select id="department" name="department" required>
+                                        <option value="">Select Department</option>
+                                        <option value="cardiology">Cardiology</option>
+                                        <option value="orthopedics">Orthopedics</option>
+                                        <option value="neurology">Neurology</option>
+                                        <option value="pediatrics">Pediatrics</option>
+                                        <option value="surgery">General Surgery</option>
+                                        <option value="dermatology">Dermatology</option>
+                                        <option value="gastroenterology">Gastroenterology</option>
+                                        <option value="ophthalmology">Ophthalmology</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="doctor">Doctor</label>
+                                    <select id="doctor" name="doctor">
+                                        <option value="">Any Available Doctor</option>
+                                        <option value="dr-johnson">Dr. Sarah Johnson (Cardiology)</option>
+                                        <option value="dr-chen">Dr. Michael Chen (Orthopedics)</option>
+                                        <option value="dr-rodriguez">Dr. Amanda Rodriguez (Neurology)</option>
+                                        <option value="dr-wilson">Dr. James Wilson (Pediatrics)</option>
+                                        <option value="dr-kim">Dr. Robert Kim (Surgery)</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="appointment-type">Appointment Type *</label>
+                                    <select id="appointment-type" name="appointment-type" required>
+                                        <option value="">Select Type</option>
+                                        <option value="consultation">Consultation</option>
+                                        <option value="follow-up">Follow-up</option>
+                                        <option value="routine-check">Routine Check-up</option>
+                                        <option value="emergency">Emergency</option>
+                                        <option value="test">Diagnostic Test</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="preferred-date">Preferred Date *</label>
+                                    <input type="text" id="preferred-date" name="preferred-date" placeholder="Select date" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="preferred-time">Preferred Time *</label>
+                                    <select id="preferred-time" name="preferred-time" required>
+                                        <option value="">Select Time Slot</option>
+                                        <option value="09:00">09:00 AM</option>
+                                        <option value="09:30">09:30 AM</option>
+                                        <option value="10:00">10:00 AM</option>
+                                        <option value="10:30">10:30 AM</option>
+                                        <option value="11:00">11:00 AM</option>
+                                        <option value="11:30">11:30 AM</option>
+                                        <option value="13:00">01:00 PM</option>
+                                        <option value="13:30">01:30 PM</option>
+                                        <option value="14:00">02:00 PM</option>
+                                        <option value="14:30">02:30 PM</option>
+                                        <option value="15:00">03:00 PM</option>
+                                        <option value="15:30">03:30 PM</option>
+                                        <option value="16:00">04:00 PM</option>
+                                        <option value="16:30">04:30 PM</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="urgency">Urgency Level</label>
+                                    <select id="urgency" name="urgency">
+                                        <option value="routine">Routine</option>
+                                        <option value="urgent">Urgent</option>
+                                        <option value="emergency">Emergency</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="symptoms">Symptoms or Reason for Visit *</label>
+                                <textarea id="symptoms" name="symptoms" rows="3" placeholder="Please describe your symptoms or reason for visit" required></textarea>
+                            </div>
+                            
+                            <h3>Personal Information</h3>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="first-name">First Name *</label>
+                                    <input type="text" id="first-name" name="first-name" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="last-name">Last Name *</label>
+                                    <input type="text" id="last-name" name="last-name" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Email Address *</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="phone">Phone Number *</label>
+                                    <input type="tel" id="phone" name="phone" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="dob">Date of Birth *</label>
+                                    <input type="text" id="dob" name="dob" placeholder="YYYY-MM-DD" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="gender">Gender *</label>
+                                    <select id="gender" name="gender" required>
+                                        <option value="">Select Gender</option>
+                                        <option value="male">Male</option>
+                                        <option value="female">Female</option>
+                                        <option value="other">Other</option>
+                                        <option value="prefer-not-to-say">Prefer not to say</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="address">Address</label>
+                                <input type="text" id="address" name="address">
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="city">City</label>
+                                    <input type="text" id="city" name="city">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="zipcode">ZIP Code</label>
+                                    <input type="text" id="zipcode" name="zipcode">
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="insurance">Insurance Provider</label>
+                                <select id="insurance" name="insurance">
+                                    <option value="">Select Insurance</option>
+                                    <option value="blue-cross">Blue Cross Blue Shield</option>
+                                    <option value="aetna">Aetna</option>
+                                    <option value="cigna">Cigna</option>
+                                    <option value="united">UnitedHealthcare</option>
+                                    <option value="medicare">Medicare</option>
+                                    <option value="medicaid">Medicaid</option>
+                                    <option value="other">Other</option>
+                                    <option value="none">No Insurance</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group checkbox-group">
+                                <input type="checkbox" id="terms" name="terms" required>
+                                <label for="terms">I agree to the <a href="#">terms and conditions</a> and understand the <a href="#">privacy policy</a> *</label>
+                            </div>
+                            
+                            <div class="form-group checkbox-group">
+                                <input type="checkbox" id="newsletter" name="newsletter">
+                                <label for="newsletter">Subscribe to our newsletter for health tips and updates</label>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-large">Book Appointment</button>
+                        </form>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="my-appointments">
+                    <div class="appointments-login">
+                        <h2>View Your Appointments</h2>
+                        <p>Sign in to view and manage your upcoming appointments</p>
+                        
+                        <div class="login-options">
+                            <div class="login-option">
+                                <h3>Existing Patients</h3>
+                                <p>Login with your patient portal account</p>
+                                <button class="btn btn-primary" onclick="location.href='portal.html'">Patient Portal Login</button>
+                            </div>
+                            
+                            <div class="login-option">
+                                <h3>New Patients</h3>
+                                <p>Don't have an account? Use your appointment reference number</p>
+                                <form class="reference-form">
+                                    <div class="form-group">
+                                        <label for="reference-number">Reference Number</label>
+                                        <input type="text" id="reference-number" name="reference-number">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="ref-dob">Date of Birth</label>
+                                        <input type="text" id="ref-dob" name="ref-dob" placeholder="YYYY-MM-DD">
+                                    </div>
+                                    <button type="submit" class="btn btn-outline">View Appointment</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-content" id="urgent-care">
+                    <div class="urgent-care-info">
+                        <h2>Urgent Care Services</h2>
+                        <p>For non-life-threatening conditions that require immediate attention</p>
+                        
+                        <div class="urgent-care-grid">
+                            <div class="urgent-care-card">
+                                <i class="fas fa-clock"></i>
+                                <h3>Wait Times</h3>
+                                <p>Current estimated wait time: <strong>15-30 minutes</strong></p>
+                                <p>Open 7 days a week, 8:00 AM - 8:00 PM</p>
+                            </div>
+                            
+                            <div class="urgent-care-card">
+                                <i class="fas fa-stethoscope"></i>
+                                <h3>Services Offered</h3>
+                                <ul>
+                                    <li>Minor injuries and fractures</li>
+                                    <li>Fevers and infections</li>
+                                    <li>Allergic reactions</li>
+                                    <li>Minor burns and cuts</li>
+                                    <li>Sprains and strains</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="urgent-care-card">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <h3>For Emergencies</h3>
+                                <p>For life-threatening conditions, please visit our Emergency Department or call 911 immediately.</p>
+                                <p>Emergency Department: <strong>Open 24/7</strong></p>
+                            </div>
+                        </div>
+                        
+                        <div class="urgent-care-actions">
+                            <button class="btn btn-primary" onclick="location.href='tel:+1234567890'">
+                                <i class="fas fa-phone"></i> Call Urgent Care: +123 456 7890
+                            </button>
+                            <button class="btn btn-outline" onclick="location.href='contact.html'">
+                                <i class="fas fa-map-marker-alt"></i> Get Directions
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-hospital"></i>
+                        <h2>Hospital</h2>
+                    </div>
+                    <p>Providing quality healthcare services with compassion and excellence since 1998.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="departments.html">Departments</a></li>
+                        <li><a href="doctors.html">Doctors</a></li>
+                        <li><a href="services.html">Services</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Patient Services</h3>
+                    <ul>
+                        <li><a href="appointments.html">Book Appointment</a></li>
+                        <li><a href="portal.html">Patient Portal</a></li>
+                        <li><a href="#">Insurance Information</a></li>
+                        <li><a href="#">Billing & Payments</a></li>
+                        <li><a href="#">Visitor Information</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Medical Drive, Health City</li>
+                        <li><i class="fas fa-phone"></i> +123 456 7890</li>
+                        <li><i class="fas fa-envelope"></i> info@hospital.com</li>
+                        <li><i class="fas fa-clock"></i> Open 24/7</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Hospital. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+ 
+
+    <script src="../script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script>
+        // Initialize date pickers
+        document.addEventListener('DOMContentLoaded', function() {
+            // Preferred date picker
+            flatpickr("#preferred-date", {
+                minDate: "today",
+                dateFormat: "Y-m-d",
+                disableMobile: true
+            });
+            
+            // Date of birth picker
+            flatpickr("#dob", {
+                maxDate: "today",
+                dateFormat: "Y-m-d",
+                disableMobile: true
+            });
+            
+            // Reference DOB picker
+            flatpickr("#ref-dob", {
+                maxDate: "today",
+                dateFormat: "Y-m-d",
+                disableMobile: true
+            });
+            
+            // Tab functionality
+            const tabButtons = document.querySelectorAll('.tab-btn');
+            const tabContents = document.querySelectorAll('.tab-content');
+            
+            tabButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const tabId = button.getAttribute('data-tab');
+                    
+                    // Remove active class from all buttons and contents
+                    tabButtons.forEach(btn => btn.classList.remove('active'));
+                    tabContents.forEach(content => content.classList.remove('active'));
+                    
+                    // Add active class to clicked button and corresponding content
+                    button.classList.add('active');
+                    document.getElementById(tabId).classList.add('active');
+                });
+            });
+            
+            // Department change event to update doctors list
+            const departmentSelect = document.getElementById('department');
+            const doctorSelect = document.getElementById('doctor');
+            
+            departmentSelect.addEventListener('change', function() {
+                const department = this.value;
+                
+                // Clear previous options except the first one
+                while (doctorSelect.options.length > 1) {
+                    doctorSelect.remove(1);
+                }
+                
+                // Add doctors based on selected department
+                if (department === 'cardiology') {
+                    addOption(doctorSelect, 'dr-johnson', 'Dr. Sarah Johnson (Cardiology)');
+                    addOption(doctorSelect, 'dr-patel', 'Dr. Lisa Patel (Cardiothoracic Surgery)');
+                } else if (department === 'orthopedics') {
+                    addOption(doctorSelect, 'dr-chen', 'Dr. Michael Chen (Orthopedics)');
+                } else if (department === 'neurology') {
+                    addOption(doctorSelect, 'dr-rodriguez', 'Dr. Amanda Rodriguez (Neurology)');
+                } else if (department === 'pediatrics') {
+                    addOption(doctorSelect, 'dr-wilson', 'Dr. James Wilson (Pediatrics)');
+                } else if (department === 'surgery') {
+                    addOption(doctorSelect, 'dr-kim', 'Dr. Robert Kim (General Surgery)');
+                } else if (department) {
+                    addOption(doctorSelect, 'any', 'Any Available Doctor');
+                }
+            });
+            
+            function addOption(select, value, text) {
+                const option = document.createElement('option');
+                option.value = value;
+                option.textContent = text;
+                select.appendChild(option);
+            }
+            
+            // Form submission
+            const appointmentForm = document.getElementById('appointment-form');
+            
+            appointmentForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Basic validation
+                if (this.checkValidity()) {
+                    // Simulate successful appointment booking
+                    alert('Appointment booked successfully! You will receive a confirmation email shortly.');
+                    this.reset();
+                } else {
+                    alert('Please fill in all required fields correctly.');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
